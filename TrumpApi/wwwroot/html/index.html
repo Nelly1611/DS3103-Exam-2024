@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trump API</title>
+</head>
+
+<style>
+    body{
+        background-color: azure;
+        font-family: Verdana;
+        color: rgb(30, 30, 30);
+        padding: 12px;
+    }
+
+
+</style>
+<body>
+    
+
+    <header>
+        <h1>Welcom to the Tump API</h1>
+    </header>
+
+    <main>
+        <section>
+            <h1>Our endpoints</h1>
+            <h3>Thoughts</h3>
+            <ul>
+                <li>Id: int</li>
+                <li>Quote: string</li>
+            </ul>
+            <p>Get all thoughts: http://localhost:5288/api/thought</p>
+
+            <h3>Merch</h3>
+            <ul>
+                <li>Id: int</li>
+                <li>ProductName: string</li>
+                <li>Category: string</li>
+                <li>Image: string</li>
+                <li>Price: int</li>
+                <li>InStock: int</li>
+            </ul>
+            <p>Get all merch: http://localhost:5288/api/merch</p>
+            <p>Get merch by categorty: http://localhost:5288/api/merch/getbycategory/[insert clohing og accessories]</p>
+
+            <h3>Staff</h3>
+            <ul>
+                <li>Id: int</li>
+                <li>FirstName: string</li>
+                <li>LastName: string</li>
+                <li>Image: string</li>
+                <li>Position: string</li>
+            </ul>
+            <p>Get all staff: http://localhost:5288/api/staff</p>
+            <p>Get staff by ID: http://localhost:5288/api/staff/[insert id]</p>
+        </section>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,145 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\html\\index.html",
+      "PackagePath": "staticwebassets\\html\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\Dan-Brouillette.jpg",
+      "PackagePath": "staticwebassets\\images\\Dan-Brouillette.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\MAGA-Hat.jpg",
+      "PackagePath": "staticwebassets\\images\\MAGA-Hat.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\MAGA-Keychain.jpg",
+      "PackagePath": "staticwebassets\\images\\MAGA-Keychain.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\Trump-Calendar.webp",
+      "PackagePath": "staticwebassets\\images\\Trump-Calendar.webp"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\Trump-Mug.jpg",
+      "PackagePath": "staticwebassets\\images\\Trump-Mug.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\Trump-Shirt.jpg",
+      "PackagePath": "staticwebassets\\images\\Trump-Shirt.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\alex-azar.jpg",
+      "PackagePath": "staticwebassets\\images\\alex-azar.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\cat.jpg",
+      "PackagePath": "staticwebassets\\images\\cat.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\cat.png",
+      "PackagePath": "staticwebassets\\images\\cat.png"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\christopher-miller.jpg",
+      "PackagePath": "staticwebassets\\images\\christopher-miller.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\dog.jpg",
+      "PackagePath": "staticwebassets\\images\\dog.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\elisabeth-devos.jpg",
+      "PackagePath": "staticwebassets\\images\\elisabeth-devos.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\eugene-scalia.jpg",
+      "PackagePath": "staticwebassets\\images\\eugene-scalia.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\jeffrey-rosen.jpg",
+      "PackagePath": "staticwebassets\\images\\jeffrey-rosen.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\katt.jpg",
+      "PackagePath": "staticwebassets\\images\\katt.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\mark-meadows.jpg",
+      "PackagePath": "staticwebassets\\images\\mark-meadows.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\mike-pence.jpg",
+      "PackagePath": "staticwebassets\\images\\mike-pence.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\robert-lighthizer.jpg",
+      "PackagePath": "staticwebassets\\images\\robert-lighthizer.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\sonny-perdue.jpg",
+      "PackagePath": "staticwebassets\\images\\sonny-perdue.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\trump-bottle.jpg",
+      "PackagePath": "staticwebassets\\images\\trump-bottle.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\trump-case.jpg",
+      "PackagePath": "staticwebassets\\images\\trump-case.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\trump-christmas-tshirt.webp",
+      "PackagePath": "staticwebassets\\images\\trump-christmas-tshirt.webp"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\trump-hodie.jpg",
+      "PackagePath": "staticwebassets\\images\\trump-hodie.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\trump-notebook.jpg",
+      "PackagePath": "staticwebassets\\images\\trump-notebook.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\trump-shirt-white.webp",
+      "PackagePath": "staticwebassets\\images\\trump-shirt-white.webp"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\trump-socks.jpg",
+      "PackagePath": "staticwebassets\\images\\trump-socks.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\trump-stickers.webp",
+      "PackagePath": "staticwebassets\\images\\trump-stickers.webp"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\trump-sweater.jpeg",
+      "PackagePath": "staticwebassets\\images\\trump-sweater.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\trump-tapestry.jpg",
+      "PackagePath": "staticwebassets\\images\\trump-tapestry.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nelly\\onedrive\\skrivebord\\trumpapi\\wwwroot\\images\\wilbur-ross.jpg",
+      "PackagePath": "staticwebassets\\images\\wilbur-ross.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.TrumpApi.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.TrumpApi.props",
+      "PackagePath": "build\\TrumpApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.TrumpApi.props",
+      "PackagePath": "buildMultiTargeting\\TrumpApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.TrumpApi.props",
+      "PackagePath": "buildTransitive\\TrumpApi.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
